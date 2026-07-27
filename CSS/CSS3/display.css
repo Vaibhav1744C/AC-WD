@@ -1,0 +1,21 @@
+h2{
+    /* h2 is a block elemet we are setting it to be inline */
+    display: inline;
+    background-color: aquamarine;
+}
+span{
+    /* ṣpan is inline element we are setting ot as block element */
+    display: block;
+    background-color:pink;
+}
+div{
+    height: 200px;
+    width: 200px;
+    background-color: greenyellow;
+    border: 2px solid black;
+    margin: 5px;
+    display: inline-block;
+}
+#third{
+    display: none;
+}
